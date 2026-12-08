@@ -6,7 +6,7 @@
 - **Engenheiro de Software & Desenvolvedor Full Stack** com mais de 10 anos de experiência em tecnologia 
 - Atualmente **Gerente de Plataforma Sistêmica na TOTVS**, cuidando da disponibilidade, estabilidade e evolução de plataformas corporativas 
 - Especialista em **integrações de APIs, gateways de pagamento e Pix**, microsserviços, CRMs e automação de processos 
-- Bacharel em Engenharia de Software (**Faculdade Pitágoras**), Desenvolvedor Web Full Stack (**Kenzie Academy Brasil**) e **MBA em Inteligência Artificial** (**PUC Minas**) 🎓
+- Bacharel em Engenharia de Software (**Faculdade Pitágoras**), Desenvolvedor Web Full Stack (**Kenzie Academy Brasil**) e **MBA em Inteligência Artificial** (**PUC Minas**)
 - Engenharia de software que transforma processos em resultados: código limpo, seguro e pensado para escalar 
 - Belo Horizonte, MG, Brasil · Disponível para projetos e consultorias
 
